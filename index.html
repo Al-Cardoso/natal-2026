@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noite de Natal</title>
+<link rel="stylesheet" href="style.css">
+<main id="cena" aria-label="Árvore de Natal em um vilarejo nevado">
+<canvas id="paisagem"></canvas><canvas id="ceu"></canvas>
+</main>
+<div id="inicio"><button id="iniciar" disabled>Iniciar</button></div>
+<div id="controles">
+<button id="pausa" aria-keyshortcuts="Space">Ⅱ Pausar</button>
+<button id="tela" hidden aria-keyshortcuts="F">⛶ Tela cheia</button>
+</div>
+<div role="status" id="aviso"></div>
+<small>© 2026 Alan Cardoso Ferreira — Todos os direitos reservados.</small><button hidden id="replay">↻ Reiniciar</button>
+<audio id="trilha" preload="auto" src="trilha-natal.mp3" aria-hidden="true"></audio>
+<script src="three.local.js"></script><script src="script.js"></script>
+</html>

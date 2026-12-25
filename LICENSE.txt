@@ -1,0 +1,24 @@
+NATAL 2026 — DIREITOS AUTORAIS
+
+Copyright © 2026 Alan Cardoso Ferreira.
+
+Todos os direitos reservados sobre os elementos originais
+de titularidade de Alan Cardoso Ferreira, na medida
+permitida pela legislação aplicável.
+
+É permitida a visualização da apresentação e o
+compartilhamento do link oficial do projeto.
+
+A reprodução, adaptação, redistribuição ou exploração
+comercial dos elementos protegidos depende de autorização
+do titular, ressalvadas as permissões legais aplicáveis
+e os termos da plataforma de publicação.
+
+O arquivo three.local.js é distribuído sob a licença MIT.
+Consulte LICENSE-THREE.txt para o aviso de copyright e a
+licença integral da biblioteca.
+
+A trilha sonora foi gerada com auxílio de inteligência
+artificial. Materiais de terceiros não são abrangidos por
+esta declaração e continuam sujeitos aos respectivos
+direitos e licenças.

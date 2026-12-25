@@ -1,0 +1,43 @@
+body{margin:0;background:#020617;overflow:hidden}canvas{position:absolute;inset:0;width:100%;height:100%}#ceu{z-index:1;pointer-events:none}
+small,button{position:fixed;z-index:3;bottom:max(12px,env(safe-area-inset-bottom));color:#fff2d6;background:#04122a99;border-radius:20px;font:clamp(11px,1.6vh,15px) Georgia;padding:7px 11px}
+small{left:10px;pointer-events:none}
+button{right:10px;border:1px solid #ffda8999;cursor:pointer;padding:9px 15px}
+button:hover,button:focus-visible{background:#193454}
+@media(max-height:450px){small,button{bottom:4px;padding:4px 8px}}
+#controles{position:fixed;z-index:4;top:max(8px,env(safe-area-inset-top));right:10px;display:flex;gap:6px}
+#controles button{position:static;min-height:36px;padding:6px 11px;font:14px system-ui;background:#04122acc}
+#controles button:hover,#controles button:focus-visible{background:#203965}
+#aviso:not(:empty){position:fixed;z-index:5;right:10px;top:56px;background:#04122a;color:white;padding:8px}
+@media(max-aspect-ratio:132/100),(max-height:480px){#controles{top:auto;bottom:max(6px,env(safe-area-inset-bottom))}#controles button{font-size:12px;padding:5px 8px}small{top:5px;bottom:auto;font-size:10px;padding:3px 6px}#replay{left:10px;right:auto;bottom:max(6px,env(safe-area-inset-bottom))}}
+
+#inicio{position:fixed;inset:0;z-index:10;background:radial-gradient(ellipse at center,#172b46,#020617 75%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;color:#ffdf9c;font-family:Georgia,serif}#inicio[hidden]{display:none}#inicio h1{font-weight:normal;font-size:clamp(36px,8vw,80px);margin:0}#iniciar{position:static;font:18px system-ui;padding:12px 38px}body:not(.iniciado) #controles,body:not(.iniciado) small{visibility:hidden}small{top:auto!important;bottom:8px!important;left:8px} @media(max-aspect-ratio:132/100){small{bottom:48px!important}}
+
+#paisagem{z-index:0}#cena canvas:not(#paisagem):not(#ceu){z-index:1}#ceu{z-index:2}
+
+
+/* Responsividade e área segura para os créditos e controles em telas menores. */
+small{box-sizing:border-box;max-width:calc(100% - 16px)}
+@media(max-aspect-ratio:116/100){
+  small{font-size:clamp(9px,2.7vw,11px);bottom:max(52px,calc(env(safe-area-inset-bottom) + 46px))!important;line-height:1.25}
+  #controles{gap:5px;right:8px;max-width:calc(100% - 16px)}
+  #controles button{min-height:36px;white-space:nowrap}
+  #aviso:not(:empty){max-width:calc(100% - 20px);box-sizing:border-box}
+}
+@media(max-height:480px) and (min-aspect-ratio:116/100){
+  small{font-size:10px;max-width:50%;bottom:8px!important}
+}
+small {
+    font-size: 9px;
+    bottom: 2px !important;
+    left: 4px;
+    opacity: 0.6;
+    background: transparent;
+    padding: 0;
+}
+
+@media (max-aspect-ratio: 132/100), (max-height: 480px) {
+    small {
+        bottom: 48px !important;
+        font-size: 8px;
+    }
+}
